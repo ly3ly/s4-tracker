@@ -4,19 +4,19 @@
   "in_uptrend": false,
   "last_extra_date": "2026-11-05",
   "last_regular_date": "2026-10-30",
-  "last_close": 277.93,
+  "last_close": 274.73,
   "total_invested": 35817.33,
   "total_shares": 16.206658961524102,
   "avg_cost_usd": 266.61,
   "account": "TIGER",
   "symbol": "QQQM",
   "portfolio": {
-    "price_usd": 277.93,
-    "value_hkd": 35133.67,
-    "profit_hkd": -683.66,
-    "return_pct": -1.91,
+    "price_usd": 274.73,
+    "value_hkd": 34729.15,
+    "profit_hkd": -1088.18,
+    "return_pct": -3.04,
     "avg_cost_usd": 266.61,
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-30"
   },
   "history": [
     {
